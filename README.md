@@ -10,7 +10,7 @@
 - **A software factory for coding agents.** An orchestrator agent splits the work, worker agents build in parallel, and a fresh reviewer agent that never saw the conversation checks every change before it lands.
 - **[commit-warden](https://github.com/razvanFrandes/commit-warden)**, open source. A commit gate agents can't argue with: no deleted tests, no loosened checks, no secrets, unless a person says yes.
 - **Durable agents with human approval.** Long-running agents on Cloudflare Durable Objects that can wait days for a person. Numbers come from SQL, never from the model.
-- **Memory and context for agents.** Lessons with evidence, offered only when a task matches, and research kept with sources and dates.
+- **[hunchbook](https://github.com/razvanFrandes/hunchbook)**, open source. Memory for coding agents that stays quiet: lessons with evidence and research with dated sources, offered only when a prompt clearly matches.
 - **Multi-agent audits.** Parallel reviewers, then three verifiers vote on every finding and false alarms are thrown out.
 - **Web products for clients.** React, Next.js and Angular front ends, Node back ends, shared codebases that ship without breaking.
 
