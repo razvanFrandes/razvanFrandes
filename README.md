@@ -2,11 +2,18 @@
 
 12 years on the web. I build products end to end, from interface to infrastructure, and the AI inside them.
 
-- **AI products:** LLM features, agents and MCP servers. The model interprets, code computes, and a person approves anything risky.
-- **Agent tooling:** orchestration, independent review and commit guards that keep coding agents honest.
-- **Web:** React, Next.js and Angular front ends, Node back ends, fast sites and shared codebases for clients.
+**What I build**
 
-<img src="https://img.shields.io/badge/Claude_Agent_SDK-191919?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude Agent SDK" /> <img src="https://img.shields.io/badge/MCP-191919?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP" /> <img src="https://img.shields.io/badge/Anthropic_API-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic API" /> <img src="https://img.shields.io/badge/OpenAI_API-191919?style=for-the-badge" alt="OpenAI API" /> <img src="https://img.shields.io/badge/Evals-191919?style=for-the-badge" alt="Evals" /> <img src="https://img.shields.io/badge/pgvector-191919?style=for-the-badge" alt="pgvector" /> <img src="https://img.shields.io/badge/Workers_AI-191919?style=for-the-badge&logo=cloudflare&logoColor=F38020" alt="Workers AI" />
+- **A software factory for coding agents.** An orchestrator agent splits the work, worker agents build in parallel, and a fresh reviewer agent that never saw the conversation checks every change before it lands.
+- **[commit-warden](https://github.com/razvanFrandes/commit-warden)**, open source. A commit gate agents can't argue with: no deleted tests, no loosened checks, no secrets, unless a person says yes.
+- **Durable agents with human approval.** Long-running agents on Cloudflare Durable Objects that can wait days for a person. Numbers come from SQL, never from the model.
+- **Memory and context for agents.** Lessons with evidence, offered only when a task matches, and research kept with sources and dates.
+- **Multi-agent audits.** Parallel reviewers, then three verifiers vote on every finding and false alarms are thrown out.
+- **Web products for clients.** React, Next.js and Angular front ends, Node back ends, shared codebases that ship without breaking.
+
+<img src="https://img.shields.io/badge/Claude_Code-191919?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude Code" /> <img src="https://img.shields.io/badge/Codex-191919?style=for-the-badge" alt="Codex" /> <img src="https://img.shields.io/badge/Claude_Agent_SDK-191919?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude Agent SDK" /> <img src="https://img.shields.io/badge/MCP-191919?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP" /> <img src="https://img.shields.io/badge/Anthropic_API-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic API" /> <img src="https://img.shields.io/badge/OpenAI_API-191919?style=for-the-badge" alt="OpenAI API" /> 
+
+<img src="https://img.shields.io/badge/Multi--agent_orchestration-191919?style=for-the-badge" alt="Multi--agent orchestration" /> <img src="https://img.shields.io/badge/Evals-191919?style=for-the-badge" alt="Evals" /> <img src="https://img.shields.io/badge/Human--in--the--loop-191919?style=for-the-badge" alt="Human--in--the--loop" /> <img src="https://img.shields.io/badge/Durable_Objects-191919?style=for-the-badge&logo=cloudflare&logoColor=F38020" alt="Durable Objects" /> <img src="https://img.shields.io/badge/Workers_AI-191919?style=for-the-badge&logo=cloudflare&logoColor=F38020" alt="Workers AI" /> <img src="https://img.shields.io/badge/pgvector-191919?style=for-the-badge" alt="pgvector" /> 
 
 <img src="https://skillicons.dev/icons?i=ts,react,nextjs,angular,nodejs,bun,python,cloudflare,postgres,sqlite,tailwind,threejs,docker,githubactions&perline=14" alt="TypeScript, React, Next.js, Angular, Node.js, Bun, Python, Cloudflare, PostgreSQL, SQLite, Tailwind, three.js, Docker, GitHub Actions" />
 
