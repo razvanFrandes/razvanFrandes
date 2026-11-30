@@ -1,4 +1,7 @@
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1220,100:1d4ed8&height=140&text=Razvan%20Frandes&fontSize=42&fontColor=ffffff&fontAlignY=42&desc=Senior%20AI%20Engineer%20%C2%B7%20Cluj%2C%20remote%20EU&descSize=18&descAlignY=70" width="100%" alt="Razvan Frandes, Senior AI Engineer" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Razvan Frandes, Senior AI Engineer. A task goes to an orchestrator, three agents build in parallel, a reviewer checks the work, and commit-warden lets good changes into main and blocks a deleted test.">
+</picture>
 
 12 years on the web. I build products end to end, from interface to infrastructure, and the AI inside them.
 
