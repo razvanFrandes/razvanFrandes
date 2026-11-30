@@ -6,6 +6,6 @@
 - **Agent tooling:** orchestration, independent review and commit guards that keep coding agents honest.
 - **Web:** React, Next.js and Angular front ends, Node back ends, fast sites and shared codebases for clients.
 
-<img src="https://skillicons.dev/icons?i=ts,react,nextjs,angular,nodejs,bun,python,cloudflare,postgres,sqlite,tailwind,threejs,docker,githubactions,wordpress&perline=15" alt="TypeScript, React, Next.js, Angular, Node.js, Bun, Python, Cloudflare, PostgreSQL, SQLite, Tailwind, three.js, Docker, GitHub Actions, WordPress" />
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,angular,nodejs,bun,python,cloudflare,postgres,sqlite,tailwind,threejs,docker,githubactions&perline=14" alt="TypeScript, React, Next.js, Angular, Node.js, Bun, Python, Cloudflare, PostgreSQL, SQLite, Tailwind, three.js, Docker, GitHub Actions" />
 
 Open to senior AI roles, full-time or B2B · [razvanfrandes.com](https://razvanfrandes.com) · [LinkedIn](https://www.linkedin.com/in/razvan-frandes)
